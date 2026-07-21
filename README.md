@@ -1,7 +1,7 @@
-<h3 align="center">Hola, soy Nazareno 👋</h3>
+<h3 align="center">Hola, soy Nazareno Ferreyro</h3>
 
 <p align="center">
-  <strong>Estudiante de Ingeniería en Informática — UCEMA</strong><br>
+  <strong>Estudiante de Ingeniería en Informática — Universidad del CEMA</strong><br>
   Buenos Aires, Argentina
 </p>
 
@@ -10,15 +10,15 @@
 Me interesa **la capa que sostiene todo lo demás**: infraestructura, administración de
 sistemas, redes y el hardware que vuelve viable la inteligencia artificial fuera de la nube.
 
-Tengo el título intermedio de **Analista en Informática** y actualmente me estoy formando
-en **servicios cloud**. Trabajo sobre todo con Python/Django y C#, y disfruto tanto del
-modelado de datos como de meter mano en Linux.
+Soy **Analista en Informática** y actualmente curso la **Ingeniería en Informática**,
+mientras me formo en **servicios cloud**. Trabajo principalmente con Python/Django y C#,
+con especial interés en el modelado de datos y la administración de sistemas Linux.
 
 ### 🛠️ Stack
 
-**Lenguajes:** `Python` · `C` · `C#` · `JavaScript` · `SQL`
-**Web / Datos:** `Django` · `.NET` · `PostgreSQL` · `MySQL` · `API REST/JSON`
-**Herramientas:** `Docker` · `Git` · `Linux`
+**Lenguajes:** `Python` · `C` · `C#`
+**Frameworks:** `Django` · `.NET`
+**Datos / Infra:** `PostgreSQL` · `Docker` · `Linux`
 
 ### 📦 Proyectos destacados
 
