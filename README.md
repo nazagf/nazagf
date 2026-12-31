@@ -10,7 +10,7 @@
 Me interesa **la capa que sostiene todo lo demás**: infraestructura, administración de
 sistemas, redes y el hardware que vuelve viable la inteligencia artificial fuera de la nube.
 
-Soy **Analista en Informática** y actualmente curso la **Ingeniería en Informática**,
+Soy **Analista en Informática** y actualmente estoy cursando **Ingeniería en Informática**,
 mientras me formo en **servicios cloud**. Trabajo principalmente con Python/Django y C#,
 con especial interés en el modelado de datos y la administración de sistemas Linux.
 
